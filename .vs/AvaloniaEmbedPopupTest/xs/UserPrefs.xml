@@ -1,0 +1,25 @@
+﻿<Properties>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.Workbench ActiveDocument="AvaloniaEmbedPopupTest/AvaloniaEmbedPopupTest.csproj">
+    <Files>
+      <File FileName="AvaloniaEmbedPopupTest/AppDelegate.cs" Line="1" Column="1" />
+      <File FileName="AvaloniaEmbedPopupTest/AvaloniaEmbedPopupTest.csproj" Line="98" Column="94" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="AvaloniaEmbedPopupTest" expanded="True" selected="True">
+            <Node name="AvaloniaEmbedPopupTest" expanded="True">
+              <Node name="Dependencies" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+</Properties>
